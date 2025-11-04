@@ -17,3 +17,9 @@ def health_check():
     return jsonify({"status": "ok", "service": "server start"})
 
 
+@serverstart_bp.route("/api", methods=["GET"])
+def health_check():
+    """server start api."""
+    return jsonify({"status": "ok", "service": "server start api"})
+
+
